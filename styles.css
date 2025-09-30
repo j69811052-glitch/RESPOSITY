@@ -1,0 +1,181 @@
+/* Importar fuente desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('dashboard-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+
+.panel {
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo oscuro semitransparente */
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+    color: #00bfff;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* Encabezado con fondo semitransparente */
+header {
+    background-color: rgba(0, 118, 215, 0.7);
+    padding: 20px;
+    border-bottom: 2px solid #ffffff;
+}
+
+/* Botón moderno */
+button {
+    background: linear-gradient(135deg, #0078d7, #00bfff);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #005fa3, #0099cc);
+    transform: scale(1.05);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #00bfff;
+}
+
+.menu a {
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  max-width: 600px;
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  text-align: left;
+}
+
+.card h2 {
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+
+
+
+body.light-mode {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+body.light-mode .panel {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+body.light-mode .card {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: #000;
+}
+
+
+
+
+@media (max-width: 600px) {
+  .panel, .card {
+    padding: 20px;
+    margin: 10px;
+    max-width: 100%;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.contacto {
+  background-color: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 40px auto;
+  color: #fff;
+}
+
+.contacto input,
+.contacto textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+.contacto button {
+  background: #00bfff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
